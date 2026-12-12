@@ -1,0 +1,5 @@
+# Optional dependencies for switching from server.py to FastAPI + ML/LIME later.
+# server.py works right now with zero pip installs!
+fastapi>=0.115.0
+uvicorn>=0.34.0
+pydantic>=2.10.0
