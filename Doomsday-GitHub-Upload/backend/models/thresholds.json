@@ -1,0 +1,16 @@
+{
+  "out_of_domain_threshold": 0.1444,
+  "ood_percentiles_on_test": {
+    "p01": 0.1185,
+    "p05": 0.1444,
+    "p10": 0.1641,
+    "p50": 0.2926
+  },
+  "claim_match_threshold": 0.2456,
+  "classifier_high_threshold": 0.65,
+  "classifier_low_threshold": 0.35,
+  "classifier_uncertain_low": 0.35,
+  "classifier_uncertain_high": 0.65,
+  "validation_confident_accuracy": 0.9976,
+  "validation_abstain_rate": 0.0214
+}

@@ -1,0 +1,33 @@
+# Datasets and large model artifacts (keep trained classifier, ignore retrieval index & CSVs)
+data/
+*.csv
+*.parquet
+*.tsv
+*.joblib
+!backend/models/tfidf_logreg.joblib
+retrieval_index.joblib
+*.pkl
+*.pt
+*.safetensors
+
+# Environment files and secrets (never commit API keys)
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend build artifacts
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

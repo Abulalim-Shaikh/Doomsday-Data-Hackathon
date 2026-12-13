@@ -1,0 +1,65 @@
+# Candidate Loaded/Sensational Words Derived from Training Split (FAKE vs REAL Log-Odds)
+# Proper names (capitalized mid-sentence >= 35%), stop words, and contraction stems excluded.
+# Please review this file manually and tell me which words to keep in literacy_checks.py.
+#
+# rank | word | log_odds_fake_vs_real | fake_count | real_count
+ 1. quot               | log_odds=7.019  | fake=1000   | real=0
+ 2. cdata              | log_odds=5.595  | fake=240    | real=0
+ 3. cking              | log_odds=5.419  | fake=201    | real=0
+ 4. bigots             | log_odds=5.292  | fake=177    | real=0
+ 5. fucking            | log_odds=5.101  | fake=146    | real=0
+ 6. whined             | log_odds=5.059  | fake=140    | real=0
+ 7. getelementbyid     | log_odds=4.947  | fake=125    | real=0
+ 8. hilarious          | log_odds=4.891  | fake=476    | real=3
+ 9. createelement      | log_odds=4.889  | fake=118    | real=0
+10. getelementsbytagname | log_odds=4.864  | fake=115    | real=0
+11. parentnode         | log_odds=4.864  | fake=115    | real=0
+12. hissy              | log_odds=4.846  | fake=113    | real=0
+13. insertbefore       | log_odds=4.838  | fake=112    | real=0
+14. jssdk              | log_odds=4.838  | fake=112    | real=0
+15. shit               | log_odds=4.82   | fake=332    | real=2
+16. xfbml              | log_odds=4.745  | fake=102    | real=0
+17. asshole            | log_odds=4.695  | fake=97     | real=0
+18. dude               | log_odds=4.643  | fake=92     | real=0
+19. pissed             | log_odds=4.621  | fake=181    | real=1
+20. bullsh             | log_odds=4.61   | fake=89     | real=0
+21. karma              | log_odds=4.61   | fake=89     | real=0
+22. wannabe            | log_odds=4.565  | fake=85     | real=0
+23. narcissistic       | log_odds=4.565  | fake=85     | real=0
+24. rino               | log_odds=4.517  | fake=81     | real=0
+25. feds               | log_odds=4.408  | fake=146    | real=1
+26. neocon             | log_odds=4.387  | fake=71     | real=0
+27. flashback          | log_odds=4.33   | fake=67     | real=0
+28. miserably          | log_odds=4.315  | fake=66     | real=0
+29. ridiculously       | log_odds=4.237  | fake=61     | real=0
+30. cops               | log_odds=4.223  | fake=610    | real=9
+31. piss               | log_odds=4.205  | fake=59     | real=0
+32. morons             | log_odds=4.205  | fake=59     | real=0
+33. bess               | log_odds=4.188  | fake=58     | real=0
+34. creepy             | log_odds=4.176  | fake=174    | real=2
+35. whine              | log_odds=4.153  | fake=113    | real=1
+36. woodshed           | log_odds=4.136  | fake=55     | real=0
+37. potus              | log_odds=4.099  | fake=323    | real=5
+38. meme               | log_odds=4.099  | fake=161    | real=2
+39. buffoon            | log_odds=4.099  | fake=53     | real=0
+40. snowflakes         | log_odds=4.081  | fake=52     | real=0
+41. clueless           | log_odds=4.071  | fake=104    | real=1
+42. grader             | log_odds=4.062  | fake=51     | real=0
+43. whiny              | log_odds=4.042  | fake=50     | real=0
+44. rapist             | log_odds=4.029  | fake=150    | real=2
+45. shady              | log_odds=4.029  | fake=150    | real=2
+46. haters             | log_odds=4.012  | fake=98     | real=1
+47. tantrum            | log_odds=3.981  | fake=239    | real=4
+48. busted             | log_odds=3.971  | fake=189    | real=3
+49. illegals           | log_odds=3.966  | fake=188    | real=3
+50. bullshit           | log_odds=3.965  | fake=235    | real=4
+51. nypd               | log_odds=3.917  | fake=134    | real=2
+52. idiot              | log_odds=3.913  | fake=268    | real=5
+53. racists            | log_odds=3.9    | fake=353    | real=7
+54. sane               | log_odds=3.856  | fake=126    | real=2
+55. disgusting         | log_odds=3.848  | fake=629    | real=14
+56. whoa               | log_odds=3.848  | fake=83     | real=1
+57. shreds             | log_odds=3.824  | fake=81     | real=1
+58. lazy               | log_odds=3.824  | fake=81     | real=1
+59. unreal             | log_odds=3.812  | fake=80     | real=1
+60. awesome            | log_odds=3.795  | fake=238    | real=5

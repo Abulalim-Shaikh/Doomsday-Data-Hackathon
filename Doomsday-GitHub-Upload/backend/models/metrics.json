@@ -1,0 +1,19 @@
+{
+  "dataset": "clean_news_v2.csv",
+  "total_unique_rows": 37425,
+  "train_rows": 29940,
+  "test_rows": 7485,
+  "accuracy": 0.9794,
+  "f1_real": 0.9815,
+  "f1_macro": 0.9792,
+  "confusion_matrix": [
+    [
+      3241,
+      97
+    ],
+    [
+      57,
+      4090
+    ]
+  ]
+}
